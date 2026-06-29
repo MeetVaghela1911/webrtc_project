@@ -1,0 +1,45 @@
+# IDE/AI configurations
+.idea/
+.vscode/
+.agent/
+.continue/
+*.iml
+*.ipr
+*.iws
+
+# Secrets
+**/google-services.json
+**/GoogleService-Info.plist
+*.jks
+*.keystore
+
+# Non-mobile platforms
+/linux/
+/macos/
+/windows/
+/web/
+
+# Build & dependency directories
+/build/
+.dart_tool/
+.pub-cache/
+.pub/
+.flutter-plugins-dependencies
+/coverage/
+
+# Miscellaneous junk files
+*.txt
+*.py
+*.zip
+.metadata
+devtools_options.yaml
+
+# Virtual environments / scratch
+.venv/
+.firebase/
+
+# System files
+.DS_Store
+*.log
+*.class
+*.swp
